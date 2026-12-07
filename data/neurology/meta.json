@@ -1,10 +1,10 @@
 {
- "built": "2026-12-06T18:01:51Z",
+ "built": "2026-12-07T23:04:18Z",
  "country": "United States",
  "area": "neurology",
  "studies": 4188,
- "registryTotal": 25231,
- "sites": 19051,
+ "registryTotal": 25229,
+ "sites": 19090,
  "hcOnly": 0,
  "categories": {
   "epilepsy": 197,
@@ -14,11 +14,11 @@
   "ms": 198,
   "headache": 126,
   "als": 115,
-  "neuromuscular": 447,
+  "neuromuscular": 448,
   "braintumour": 574,
   "stroke": 532,
   "dementia": 680,
-  "injury": 526,
+  "injury": 525,
   "generalneuro": 53,
   "sleep": 209
  },
