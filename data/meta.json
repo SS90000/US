@@ -1,32 +1,32 @@
 {
- "built": "2026-12-15T06:52:46Z",
+ "built": "2026-12-16T04:27:59Z",
  "country": "United States",
- "studies": 25252,
- "registryTotal": 25252,
+ "studies": 25276,
+ "registryTotal": 25276,
  "areas": {
   "oncology": {
    "studies": 7716,
-   "sites": 91349
+   "sites": 91429
   },
   "neurology": {
-   "studies": 4195,
-   "sites": 19044
+   "studies": 4200,
+   "sites": 19050
   },
   "other": {
-   "studies": 14461,
-   "sites": 66847
+   "studies": 14482,
+   "sites": 66989
   },
   "rare": {
-   "studies": 4473,
-   "sites": 41529
+   "studies": 4482,
+   "sites": 41554
   }
  },
  "hcOnly": 0,
  "hcNoRegistry": null,
  "notIncluded": {
-  "ACTIVE_NOT_RECRUITING": 10560,
-  "ENROLLING_BY_INVITATION": 1988,
-  "SUSPENDED": 789
+  "ACTIVE_NOT_RECRUITING": 10556,
+  "ENROLLING_BY_INVITATION": 1987,
+  "SUSPENDED": 790
  },
  "source": "ClinicalTrials.gov API v2"
 }
