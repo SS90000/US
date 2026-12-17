@@ -1,32 +1,32 @@
 {
- "built": "2026-12-16T19:33:59Z",
+ "built": "2026-12-17T15:55:36Z",
  "country": "United States",
  "area": "neurology",
- "studies": 4199,
- "registryTotal": 25270,
- "sites": 19077,
+ "studies": 4197,
+ "registryTotal": 25266,
+ "sites": 19076,
  "hcOnly": 0,
  "categories": {
   "epilepsy": 197,
-  "childneuro": 594,
+  "childneuro": 593,
   "neuroinfect": 51,
-  "movement": 440,
+  "movement": 442,
   "ms": 202,
   "headache": 124,
-  "als": 119,
-  "neuromuscular": 448,
-  "braintumour": 571,
-  "stroke": 532,
-  "dementia": 681,
-  "injury": 528,
-  "generalneuro": 55,
-  "sleep": 210
+  "als": 118,
+  "neuromuscular": 449,
+  "braintumour": 570,
+  "stroke": 531,
+  "dementia": 680,
+  "injury": 525,
+  "generalneuro": 56,
+  "sleep": 211
  },
  "kinds": {
-  "obs": 814,
+  "obs": 812,
   "diag": 188,
-  "treat": 2214,
-  "support": 983
+  "treat": 2216,
+  "support": 981
  },
  "source": "ClinicalTrials.gov API v2"
 }
